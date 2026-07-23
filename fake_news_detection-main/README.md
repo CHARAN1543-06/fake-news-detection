@@ -8,7 +8,7 @@ A modern, full-stack application leveraging NLP and Computer Vision techniques t
 - **React Frontend**: Beautiful, responsive dashboard built with Vite and Tailwind CSS.
 - **Dockerized**: Ready for immediate cloud deployment.
 - **Admin Dashboard**: Aggregates usage metrics and identifies widespread anomalies.
-- ** LIVE DEMO-https://fake-news-detection-1-0x88.onrender.com/analyzer
+- ** LIVE DEMO-(https://fake-news-detection-ten-roan.vercel.app/)
 
 ## Prerequisites
 - Docker & Docker Compose
